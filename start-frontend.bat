@@ -1,0 +1,9 @@
+@echo off
+echo Starting Frontend Server...
+cd frontend
+echo Installing dependencies (if needed)...
+call npm.cmd install
+echo.
+echo Starting Next.js dev server...
+call npm.cmd run dev
+pause
